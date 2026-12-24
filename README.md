@@ -1,70 +1,17 @@
-# Getting Started with Create React App
+# Legacy Academic Portfolio — React
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+**Historical source snapshot:** [2024-12-31 (db97f99)](https://github.com/abdullahsoomro/abdullahsoomro.github.io/commit/db97f997d3b6c3c30f4cd29c52c347ca6f6099e1). This README is a retrospective description of that revision, not a claim that documentation or deployment existed on that date.
 
-## Available Scripts
+A historical Create React App portfolio prototype presenting academic interests, research projects, publications, courses and contact information.
 
-In the project directory, you can run:
+## Application flow
+- [src/App.js](src/App.js) defines the primary page sections, project/publication cards and contact form state.
+- [src/index.js](src/index.js) is the React entry point; [src/App.css](src/App.css) contains component styles.
+- [public/](public/) contains the browser shell and static assets.
+- [GitHub Actions workflow](.github/workflows/jekyll-gh-pages.yml) is a Jekyll Pages workflow; it does not establish a verified React build/deployment.
 
-### `npm start`
+## Local development
+The project was bootstrapped with Create React App. In a compatible Node environment run `npm ci`, `npm start`, `npm test` or `npm run build`. The historical source imports local UI aliases/components and icons not fully supplied/configured in this checkout; a clean build is not confirmed. The contact handler is a stub, not a working backend.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
-
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
-
-### `npm test`
-
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## Engineering progression
+This is a web prototype, not an ML experiment or a hosted prediction service. A later [Next.js portfolio](https://www.soomro.site) provides project case studies and browser-based demonstrations. Historical prototype content is not evidence of model deployment.
